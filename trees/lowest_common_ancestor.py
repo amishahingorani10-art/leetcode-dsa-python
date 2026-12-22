@@ -15,4 +15,4 @@ class Solution:
                 current=current.right
             else:
                 return current
-        
+            
